@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Citation Map · Nofollow East Lab</title>
+<meta name="description" content="See which websites AI answers cite for the questions your buyers ask.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800..900&family=Inter:wght@400;500&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+:root{--k:#000501;--t:#36817F;--tint:#84cfcc;--l:rgba(255,255,255,.16);--dim:rgba(255,255,255,.62);--warn:#e08a5c;--mono:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--k);color:#fff;font:400 16px/1.5 Inter,system-ui,sans-serif;padding:0 max(16px,4vw)}
+.w{max-width:1100px;margin:0 auto;padding:48px 0 40px}
+.m{font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--t)}
+h1{font:900 clamp(32px,5.5vw,64px)/1 Archivo,Impact,sans-serif;font-stretch:125%;text-transform:uppercase;margin:12px 0}
+h2{font:900 clamp(20px,2.4vw,28px)/1.1 Archivo,Impact,sans-serif;font-stretch:125%;text-transform:uppercase;margin:34px 0 10px}
+p.lead{color:var(--dim);font-size:18px;max-width:680px;margin:0 0 24px}
+label{display:block;font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin:14px 0 6px}
+input[type=text],input[type=password],textarea{width:100%;font:400 15px Inter,sans-serif;color:#fff;background:transparent;border:1px solid var(--l);padding:11px 12px;border-radius:0}
+textarea{min-height:110px;resize:vertical}
+input:focus-visible,textarea:focus-visible,button:focus-visible{outline:2px solid var(--tint);outline-offset:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:700px){.two{grid-template-columns:1fr}}
+.two>div{min-width:0}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:18px 0}
+button{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#fff;background:none;border:1px solid var(--l);padding:12px 16px;cursor:pointer}
+button.p{background:#fff;color:var(--k);border-color:#fff}
+button:disabled{opacity:.5;cursor:wait}
+.warn{border:1px solid var(--warn);color:var(--warn);padding:10px 12px;font:500 12px/1.6 var(--mono);margin-top:12px}
+.chip{display:inline-block;font:500 10px var(--mono);letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--l);padding:2px 8px;color:var(--dim)}
+.chip.y{border-color:var(--tint);color:var(--tint);background:rgba(54,129,127,.2)}
+.chip.n{border-color:var(--warn);color:var(--warn)}
+.card{border:1px solid var(--l);padding:16px;background:#020807}
+.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+@media(max-width:700px){.kpi{grid-template-columns:1fr}}
+.kpi .card b{display:block;font:900 clamp(28px,4vw,44px)/1 Archivo,Impact,sans-serif;font-stretch:125%;color:var(--tint)}
+.kpi .card span{font:500 11px var(--mono);color:var(--dim);text-transform:uppercase;letter-spacing:.08em}
+svg{width:100%;height:auto;display:block}
+svg text{font:500 11px "JetBrains Mono",monospace;fill:#fff}
+svg .q text{fill:var(--dim)}
+.rows{display:grid;gap:6px;margin-top:10px}
+.rw{display:grid;grid-template-columns:minmax(0,200px) 1fr 36px;gap:10px;align-items:center;font:500 12px var(--mono)}
+.rw .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rw .b{height:14px;background:rgba(255,255,255,.08)}.rw .b i{display:block;height:100%;background:var(--tint);transition:width .8s}
+.rw.me .b i{background:#fff}.rw.me .t{color:#fff;font-weight:700}
+.rw em{font-style:normal;text-align:right}
+.dim{color:var(--dim);font-size:14px}
+a{color:var(--tint)}
+details{border-top:1px solid var(--l);padding:10px 0}
+summary{cursor:pointer;font:500 13px var(--mono)}
+.urls a{display:block;font-size:12px;word-break:break-all;margin:4px 0}
+footer{border-top:1px solid var(--l);margin-top:30px;padding-top:20px;font:500 12px var(--mono);color:var(--dim)}
+.prov{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px}
+@media(max-width:900px){.prov{grid-template-columns:1fr 1fr}}@media(max-width:600px){.prov{grid-template-columns:1fr}}
+.prov>div{min-width:0}.pc{border:1px solid var(--l);padding:12px}.pc.on{border-color:var(--t)}.pc label{margin:10px 0 4px}
+.cav{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:6px}.cav li{font-size:13px;color:var(--dim);padding-left:16px;position:relative}.cav li:before{content:"";position:absolute;left:0;top:.65em;width:8px;height:1px;background:var(--warn)}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:520px}th,td{border:1px solid var(--l);padding:10px;font:500 12px var(--mono);text-align:left}th{color:var(--dim);text-transform:uppercase;letter-spacing:.08em}
+.pl{display:inline-block;font:700 10px var(--mono);border:1px solid var(--tint);color:var(--tint);padding:1px 5px;margin-left:3px}
+</style></head><body><div class="w">
+<div class="m">Nofollow East Lab · Tool</div>
+<h1>Citation map</h1>
+<p class="lead">Ask AI search the questions your buyers ask, then see which websites it cites. The sites cited most are where you want to be mentioned.</p>
+<label for="q" style="margin-top:0">Questions (one per line, up to 6)</label>
+<textarea id="q">best CRM for a small sales team
+how to choose a CRM
+CRM software pricing comparison
+easiest CRM to set up</textarea>
+<label for="d">Your domain</label><input type="text" id="d" value="hubspot.com" autocomplete="off">
+<div class="m" style="margin-top:22px">Assistants (turn on the ones you have a key for)</div>
+<div class="prov" id="P"></div>
+<div class="warn" role="note">Keys stay in this page's memory and go only to each provider. They are never stored. Use restricted keys. Each question is sent to every assistant you turn on, so costs rise with questions × assistants.</div>
+<ul class="cav" id="cav"></ul>
+<div class="bar"><button class="p" id="run">Map the citations</button><label style="margin:0;display:flex;gap:8px;align-items:center;text-transform:none;letter-spacing:0;font-size:13px"><input type="checkbox" id="demo" checked> Demo mode (sample data)</label><span id="st" class="dim" role="status"></span></div>
+<div id="out" hidden>
+<div class="kpi"><div class="card"><b id="k1">0</b><span>Citations</span></div><div class="card"><b id="k2">0</b><span>Different sites</span></div><div class="card"><b id="k3">0</b><span>Questions citing you</span></div></div>
+<h2>The map</h2><div class="card"><svg id="map" role="img" aria-label="Map linking each question to the sites cited for it"></svg></div>
+<div class="dim" style="margin-top:8px">Line thickness shows how many times a site was cited for that question. Your domain is white.</div>
+<h2>By assistant</h2><div class="tw"><table id="bp"></table></div><h2>Most cited sites</h2><div class="rows" id="rows"></div>
+<h2>Where you are missing</h2><div class="dim" id="gap"></div>
+<h2>Every source</h2><div id="all"></div>
+<div class="bar"><button id="cp">Copy as CSV</button><span class="dim" id="cps" role="status"></span></div>
+</div>
+<p class="dim" style="margin-top:26px">One run is a snapshot. AI answers vary, so run it a few times. These are API results with web search switched on. They are close to, but not the same as, what people see in the consumer apps and in Google AI Overviews.</p>
+<footer>Part of the Nofollow East Lab · MIT license</footer></div>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'').toLowerCase()}catch(e){return null}};
+const J=async(url,h,b)=>{const r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json',...h},body:JSON.stringify(b)});const j=await r.json();if(!r.ok)throw new Error(j.error?.message||j.error||r.status);return j};
+const PR=[
+{id:'px',l:'P',n:'Perplexity',m:'sonar',cav:'Perplexity: searches the web on every answer, so it cites the most sources.',run:async(k,m,q)=>{const j=await J('https://api.perplexity.ai/chat/completions',{Authorization:'Bearer '+k},{model:m,messages:[{role:'user',content:q}]});return(j.citations||(j.search_results||[]).map(x=>x.url)||[]).map(u=>({url:u,dom:host(u)}))}},
+{id:'oa',l:'O',n:'ChatGPT (OpenAI)',m:'gpt-4.1',cav:'OpenAI: uses the Responses API with the web_search tool. The model decides whether to search, so some answers may cite nothing.',run:async(k,m,q)=>{const j=await J('https://api.openai.com/v1/responses',{Authorization:'Bearer '+k},{model:m,tools:[{type:'web_search'}],input:q});const o=[];(j.output||[]).forEach(it=>(it.content||[]).forEach(c=>(c.annotations||[]).forEach(a=>{if(a.type==='url_citation')o.push({url:a.url,dom:host(a.url)})})));return o}},
+{id:'an',l:'C',n:'Claude (Anthropic)',m:'claude-sonnet-5-5',cav:'Claude: uses the web search tool, which your organization admin must switch on in the Anthropic Console. It may search several times per question.',run:async(k,m,q)=>{const j=await J('https://api.anthropic.com/v1/messages',{'x-api-key':k,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},{model:m,max_tokens:1500,tools:[{type:'web_search_20250305',name:'web_search',max_uses:3}],messages:[{role:'user',content:q}]});const o=[];(j.content||[]).forEach(c=>{if(c.type==='web_search_tool_result'&&Array.isArray(c.content))c.content.forEach(x=>{if(x.url)o.push({url:x.url,dom:host(x.url)})});if(c.type==='web_search_tool_result'&&c.content&&c.content.error_code)throw new Error('Web search error: '+c.content.error_code)});return o}},
+{id:'ge',l:'G',n:'Gemini (Google)',m:'gemini-3.6-flash',cav:'Gemini: uses grounding with Google Search. Source links come back as Google redirect links, so sites are identified by the domain Google reports. If the model does not search, there are no sources.',run:async(k,m,q)=>{const j=await J('https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(m)+':generateContent',{'x-goog-api-key':k},{contents:[{parts:[{text:q}]}],tools:[{google_search:{}}]});const ch=(j.candidates?.[0]?.groundingMetadata?.groundingChunks)||[];return ch.filter(c=>c.web).map(c=>{const t=(c.web.title||'').toLowerCase().trim();return{url:c.web.uri,dom:/^[a-z0-9.-]+\.[a-z]{2,}$/.test(t)?t.replace(/^www\./,''):host(c.web.uri)}})}}];
+const DEMO={'best CRM for a small sales team':['https://www.g2.com/categories/crm','https://www.capterra.com/crm-software/','https://zapier.com/blog/best-crm-app/','https://www.hubspot.com/products/crm','https://www.pcmag.com/picks/the-best-crm-software'],'how to choose a CRM':['https://www.forbes.com/advisor/business/software/best-crm-small-business/','https://www.hubspot.com/crm/how-to-choose','https://www.reddit.com/r/sales/','https://www.salesforce.com/crm/what-is-crm/'],'CRM software pricing comparison':['https://www.g2.com/categories/crm','https://www.capterra.com/crm-software/','https://www.pipedrive.com/en/pricing','https://www.zoho.com/crm/zohocrm-pricing.html'],'easiest CRM to set up':['https://zapier.com/blog/best-crm-app/','https://www.reddit.com/r/smallbusiness/','https://www.pcmag.com/picks/the-best-crm-software','https://www.g2.com/categories/crm']};
+$('#P').innerHTML=PR.map(p=>`<div class="pc" id="pc-${p.id}"><label style="margin:0;display:flex;gap:8px;align-items:center;text-transform:none;letter-spacing:0"><input type="checkbox" class="ck" data-id="${p.id}" ${p.id==='px'?'checked':''}><b>${p.n}</b></label><label for="k-${p.id}">API key</label><input type="password" id="k-${p.id}" autocomplete="off" placeholder="paste key"><label for="m-${p.id}">Model</label><input type="text" id="m-${p.id}" value="${p.m}"></div>`).join('');
+const cav=()=>{const on=PR.filter(p=>$('.ck[data-id='+p.id+']').checked);$('#cav').innerHTML=on.map(p=>'<li>'+esc(p.cav)+'</li>').join('')+(on.length?'<li>Model names change often. If a call fails, check the model name against the provider\'s current list.</li>':'')};
+document.querySelectorAll('.ck').forEach(c=>c.onchange=()=>{$('#pc-'+c.dataset.id).classList.toggle('on',c.checked);cav()});$('#pc-px').classList.add('on');cav();
+let DATA=null;
+$('#run').onclick=async()=>{const qs=$('#q').value.split('\n').map(x=>x.trim()).filter(Boolean).slice(0,6),me=$('#d').value.trim().toLowerCase().replace(/^https?:\/\//,'').replace(/^www\./,'').replace(/\/.*$/,''),demo=$('#demo').checked;
+const sel=demo?PR.filter(p=>p.id==='px'||p.id==='oa'||p.id==='an'||p.id==='ge'):PR.filter(p=>$('.ck[data-id='+p.id+']').checked);
+if(!qs.length||!sel.length){$('#st').textContent='Choose at least one assistant.';return}
+const miss=!demo&&sel.filter(p=>!$('#k-'+p.id).value.trim());if(miss&&miss.length){$('#st').textContent='Enter a key for: '+miss.map(p=>p.n).join(', ');return}
+const b=$('#run');b.disabled=true;$('#st').textContent='Asking '+sel.length+' assistant(s)…';$('#out').hidden=true;const res=[];let errs=[];
+await Promise.all(qs.flatMap(q=>sel.map(async p=>{try{let src;if(demo){await new Promise(z=>setTimeout(z,300+Math.random()*600));const base=DEMO[q]||Object.values(DEMO)[0];const keep=base.filter((_,i)=>(i+p.l.charCodeAt(0))%4!==0||i<2);src=keep.map(u=>({url:u,dom:host(u)}))}else src=await p.run($('#k-'+p.id).value.trim(),$('#m-'+p.id).value.trim(),q);
+res.push({q,p:p.id,l:p.l,n:p.n,src:src.filter(x=>x.dom)})}catch(e){errs.push(p.n+': '+String(e.message||e));res.push({q,p:p.id,l:p.l,n:p.n,src:[],e:1})}})));
+DATA={res,me,sel,qs,demo};render();b.disabled=false;$('#st').innerHTML=(demo?'Sample data. ':'')+(errs.length?esc(errs.length+' call(s) failed. First error: '+errs[0]):'Done.')};
+function render(){const{res,me,sel,qs}=DATA,isMe=h=>h===me||h.endsWith('.'+me);const cnt={},by={},pair={};let tot=0;
+res.forEach(r=>{[...new Set(r.src.map(x=>x.dom))].forEach(d=>{tot++;cnt[d]=(cnt[d]||0)+1;(by[d]=by[d]||new Set()).add(r.l);pair[r.q+'|'+d]=(pair[r.q+'|'+d]||0)+1})});
+const dom=Object.entries(cnt).sort((a,b)=>b[1]-a[1]);
+const qMine=qs.filter(q=>res.some(r=>r.q===q&&r.src.some(x=>isMe(x.dom))));
+$('#k1').textContent=tot;$('#k2').textContent=dom.length;$('#k3').textContent=qMine.length+' of '+qs.length;
+$('#bp').innerHTML='<tr><th>Assistant</th><th>Sources</th><th>Questions citing '+esc(me||'you')+'</th></tr>'+sel.map(p=>{const rr=res.filter(r=>r.p===p.id);const n=rr.reduce((a,r)=>a+r.src.length,0),c=new Set(rr.filter(r=>r.src.some(x=>isMe(x.dom))).map(r=>r.q)).size,er=rr.filter(r=>r.e).length;return`<tr><td>${esc(p.n)}</td><td>${er===rr.length?'Error':n+(er?' ('+er+' failed)':'')}</td><td>${er===rr.length?'—':c+' of '+qs.length}</td></tr>`}).join('');
+$('#rows').innerHTML=dom.slice(0,12).map(([h,n])=>`<div class="rw${isMe(h)?' me':''}"><span class="t">${esc(h)}${[...by[h]].map(l=>'<span class="pl">'+l+'</span>').join('')}</span><div class="b"><i style="width:${n/dom[0][1]*100}%"></i></div><em>${n}</em></div>`).join('')||'<div class="dim">No sources returned.</div>';
+const top=dom.slice(0,10).map(x=>x[0]);const Hh=Math.max(qs.length,top.length)*34+20;
+$('#map').setAttribute('viewBox',`0 0 700 ${Hh}`);let s='<g class="q">';const qy=i=>20+i*(Hh-40)/Math.max(qs.length-1,1),dy=i=>20+i*(Hh-40)/Math.max(top.length-1,1);
+qs.forEach((q,qi)=>top.forEach((h,di)=>{const n=pair[q+'|'+h];if(n)s+=`<line x1="250" y1="${qy(qi)}" x2="450" y2="${dy(di)}" stroke="${isMe(h)?'#fff':'#36817F'}" stroke-width="${1+n*1.2}" opacity=".8"/>`}));
+qs.forEach((q,i)=>{const t=q.length>34?q.slice(0,33)+'…':q;s+=`<circle cx="250" cy="${qy(i)}" r="5" fill="#84cfcc"/><text x="240" y="${qy(i)+4}" text-anchor="end">${esc(t)}</text>`});
+top.forEach((h,i)=>{s+=`<circle cx="450" cy="${dy(i)}" r="${4+Math.min(cnt[h],6)}" fill="${isMe(h)?'#fff':'#84cfcc'}"/><text x="${462+Math.min(cnt[h],6)}" y="${dy(i)+4}" style="${isMe(h)?'font-weight:700':''}">${esc(h)}</text>`});
+$('#map').innerHTML=s+'</g>';
+const missQ=qs.filter(q=>!qMine.includes(q));
+$('#gap').innerHTML=missQ.length?`${esc(me)} was not cited for: ${missQ.map(q=>'<span class="chip n">'+esc(q)+'</span>').join(' ')}<br><br>The sites cited most for those questions, such as <b style="color:#fff">${esc(dom.filter(d=>!isMe(d[0])).slice(0,3).map(d=>d[0]).join(', '))}</b>, are the places to earn a mention or a listing.`:`${esc(me)} was cited for every question.`;
+$('#all').innerHTML=res.map(r=>`<details><summary>${esc(r.q)} · ${esc(r.n)} · ${r.e?'error':r.src.length+' sources'}</summary><div class="urls">${r.src.map(x=>/^https?:\/\//.test(x.url)?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.dom)} · ${esc(x.url)}</a>`:'').join('')||'None'}</div></details>`).join('');
+$('#out').hidden=false}
+$('#cp').onclick=async()=>{const rows=['question,assistant,domain,url'];DATA.res.forEach(r=>r.src.forEach(x=>rows.push([r.q,r.n,x.dom,x.url].map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(','))));const t=rows.join('\n');try{await navigator.clipboard.writeText(t);$('#cps').textContent='Copied'}catch(e){$('#cps').textContent='Copy blocked by the browser'}};
+</script></body></html>
